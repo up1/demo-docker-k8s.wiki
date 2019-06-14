@@ -1,0 +1,4 @@
+## Step 1
+```
+$git clone https://github.com/up1/demo-docker-k8s.git
+```
